@@ -1,712 +1,712 @@
 {
   "AAPL": {
-    "prediction": 0.263162130821856,
+    "prediction": 0.13390744410695407,
     "regime": "uptrend",
-    "price": 349.4599914550781,
+    "price": 354.04998779296875,
     "sentiment": 0.0,
     "sector": "Technology",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "MSFT": {
-    "prediction": 0.34650992941386577,
+    "prediction": 0.26793218205889413,
     "regime": "downtrend",
-    "price": 458.57000732421875,
+    "price": 476.8800048828125,
     "sentiment": 0.0,
     "sector": "Technology",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "GOOGL": {
-    "prediction": 0.6953041177142494,
+    "prediction": 0.6947963258022093,
     "regime": "downtrend",
-    "price": 287.75,
+    "price": 284.54998779296875,
     "sentiment": 0.0,
     "sector": "Technology",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "AMZN": {
-    "prediction": 0.38609159365167905,
+    "prediction": 0.3667375038988786,
     "regime": "uptrend",
-    "price": 255.25999450683594,
+    "price": 259.42999267578125,
     "sentiment": 0.0,
     "sector": "Consumer",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "NVDA": {
-    "prediction": 0.6018069158464529,
+    "prediction": 0.6208552017451758,
     "regime": "volatile",
-    "price": 130.8699951171875,
+    "price": 129.86000061035156,
     "sentiment": 0.0,
     "sector": "Technology",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "META": {
-    "prediction": 0.5390567501939869,
+    "prediction": 0.42821641637691565,
     "regime": "downtrend",
-    "price": 650.5999755859375,
+    "price": 660.1154174804688,
     "sentiment": 0.0,
     "sector": "Communications",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "TSLA": {
-    "prediction": 0.5336455103604607,
-    "regime": "volatile",
-    "price": 368.1199951171875,
+    "prediction": 0.5413100792322191,
+    "regime": "sideways",
+    "price": 364.70001220703125,
     "sentiment": 0.0,
     "sector": "Consumer",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "AMD": {
-    "prediction": 0.5884106960474971,
-    "regime": "volatile",
-    "price": 428.69000244140625,
+    "prediction": 0.6379880244741583,
+    "regime": "downtrend",
+    "price": 418.9599914550781,
     "sentiment": 0.0,
     "sector": "Technology",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "NFLX": {
-    "prediction": 0.7194083878806656,
+    "prediction": 0.7292166103873354,
     "regime": "downtrend",
-    "price": 58.97999954223633,
+    "price": 59.459999084472656,
     "sentiment": 0.0,
     "sector": "Communications",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "SPY": {
-    "prediction": 0.6897784214888275,
+    "prediction": 0.6845723216660013,
     "regime": "volatile",
-    "price": 721.1400146484375,
+    "price": 724.3599853515625,
     "sentiment": 0.0,
     "sector": "Market",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "QQQ": {
-    "prediction": 0.7748221121353678,
+    "prediction": 0.7560317446442185,
     "regime": "volatile",
-    "price": 644.1599731445312,
+    "price": 649.72998046875,
     "sentiment": 0.0,
     "sector": "Technology",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "IWM": {
-    "prediction": 0.6810609814628171,
+    "prediction": 0.6823286093718484,
     "regime": "downtrend",
-    "price": 271.44000244140625,
+    "price": 270.489990234375,
     "sentiment": 0.0,
     "sector": "Market",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "DIA": {
-    "prediction": 0.5459820958176346,
+    "prediction": 0.5455388437229038,
     "regime": "downtrend",
-    "price": 504.4200134277344,
+    "price": 507.5199890136719,
     "sentiment": 0.0,
     "sector": "Market",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "XLF": {
-    "prediction": 0.4248826440708835,
+    "prediction": 0.42002192682617767,
     "regime": "uptrend",
-    "price": 56.25,
+    "price": 56.369998931884766,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "XLK": {
-    "prediction": 0.8195643908529926,
+    "prediction": 0.8025676151294707,
     "regime": "volatile",
-    "price": 157.22999572753906,
+    "price": 159.5500030517578,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "XLE": {
-    "prediction": 0.55772147876081,
+    "prediction": 0.5912659589075676,
     "regime": "downtrend",
-    "price": 62.4900016784668,
+    "price": 62.65999984741211,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "XLV": {
-    "prediction": 0.2873385693233144,
+    "prediction": 0.2884453620005497,
     "regime": "uptrend",
-    "price": 185.33999633789062,
+    "price": 185.10000610351562,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "JPM": {
-    "prediction": 0.7242337962295855,
+    "prediction": 0.7259799044665849,
     "regime": "downtrend",
-    "price": 314.7799987792969,
+    "price": 311.5299987792969,
     "sentiment": 0.0,
     "sector": "Financials",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "V": {
-    "prediction": 0.3004984100018898,
+    "prediction": 0.28312335954003964,
     "regime": "uptrend",
-    "price": 433.55999755859375,
+    "price": 437.4700012207031,
     "sentiment": 0.0,
     "sector": "Financials",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "GS": {
-    "prediction": 0.7233124902251796,
+    "prediction": 0.7443060433594582,
     "regime": "downtrend",
-    "price": 801.5,
+    "price": 806.22998046875,
     "sentiment": 0.0,
     "sector": "Financials",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "BAC": {
-    "prediction": 0.22345196481446597,
+    "prediction": 0.3744465680440777,
     "regime": "downtrend",
     "price": 46.540000915527344,
     "sentiment": 0.0,
     "sector": "Financials",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "MS": {
-    "prediction": 0.570822565029556,
+    "prediction": 0.6573754461375116,
     "regime": "downtrend",
-    "price": 167.2899932861328,
+    "price": 168.5,
     "sentiment": 0.0,
     "sector": "Financials",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "WFC": {
-    "prediction": 0.668426797372957,
+    "prediction": 0.6683488475322346,
     "regime": "downtrend",
-    "price": 79.8499984741211,
+    "price": 79.4000015258789,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "C": {
-    "prediction": 0.4527548944437514,
+    "prediction": 0.4985800067095568,
     "regime": "downtrend",
-    "price": 115.23999786376953,
+    "price": 113.36000061035156,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "AXP": {
-    "prediction": 0.36837603727603196,
+    "prediction": 0.4849612802308011,
     "regime": "sideways",
-    "price": 308.42999267578125,
+    "price": 309.8800048828125,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "BLK": {
-    "prediction": 0.5007467219013986,
+    "prediction": 0.4907796964238245,
     "regime": "uptrend",
-    "price": 1128.300048828125,
+    "price": 1135.0799560546875,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "JNJ": {
-    "prediction": 0.5689101779088149,
+    "prediction": 0.5242299916147276,
     "regime": "uptrend",
-    "price": 267.9100036621094,
+    "price": 267.8399963378906,
     "sentiment": 0.0,
     "sector": "Healthcare",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "PFE": {
-    "prediction": 0.43435917539164337,
+    "prediction": 0.40527864460323537,
     "regime": "uptrend",
-    "price": 28.920000076293945,
+    "price": 28.729999542236328,
     "sentiment": 0.0,
     "sector": "Healthcare",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "UNH": {
-    "prediction": 0.5945855390244312,
+    "prediction": 0.6121831189810388,
     "regime": "volatile",
-    "price": 358.6000061035156,
+    "price": 361.5799865722656,
     "sentiment": 0.0,
     "sector": "Healthcare",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "ABBV": {
-    "prediction": 0.5847292877213458,
+    "prediction": 0.5703644822788942,
     "regime": "uptrend",
-    "price": 289.3699951171875,
+    "price": 290.9100036621094,
     "sentiment": 0.0,
     "sector": "Healthcare",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "LLY": {
-    "prediction": 0.38667123498460604,
+    "prediction": 0.3911273699125658,
     "regime": "uptrend",
-    "price": 1428.5400390625,
+    "price": 1424.0999755859375,
     "sentiment": 0.0,
     "sector": "Healthcare",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "MRK": {
-    "prediction": 0.7786890988397188,
+    "prediction": 0.7903704480503039,
     "regime": "downtrend",
-    "price": 143.0500030517578,
+    "price": 143.85000610351562,
     "sentiment": 0.0,
     "sector": "Healthcare",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "MRNA": {
-    "prediction": 0.2699473607452384,
+    "prediction": 0.2999864847441,
     "regime": "uptrend",
-    "price": 258.3900146484375,
+    "price": 256.67999267578125,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "GILD": {
-    "prediction": 0.3198785205085656,
+    "prediction": 0.3321416480584075,
     "regime": "uptrend",
-    "price": 173.35000610351562,
+    "price": 171.72000122070312,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "REGN": {
-    "prediction": 0.45702073727496617,
+    "prediction": 0.3320320758037472,
     "regime": "uptrend",
-    "price": 1035.22998046875,
+    "price": 1060.47998046875,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "WMT": {
-    "prediction": 0.7664254699003588,
+    "prediction": 0.7236205204392513,
     "regime": "uptrend",
-    "price": 125.46981811523438,
+    "price": 126.05863952636719,
     "sentiment": 0.0,
     "sector": "Staples",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "COST": {
-    "prediction": 0.47275674415381247,
+    "prediction": 0.47374048771701327,
     "regime": "uptrend",
-    "price": 1096.72998046875,
+    "price": 1085.8599853515625,
     "sentiment": 0.0,
     "sector": "Consumer",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "HD": {
-    "prediction": 0.4925881673205081,
+    "prediction": 0.49183717893939566,
     "regime": "uptrend",
-    "price": 352.20001220703125,
+    "price": 348.42999267578125,
     "sentiment": 0.0,
     "sector": "Consumer",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "MCD": {
-    "prediction": 0.1444150686209948,
+    "prediction": 0.14163817203539525,
     "regime": "uptrend",
-    "price": 284.07000732421875,
+    "price": 283.3500061035156,
     "sentiment": 0.0,
     "sector": "Consumer",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "KO": {
-    "prediction": 0.2650682246597433,
+    "prediction": 0.26968373446423444,
     "regime": "uptrend",
-    "price": 96.33999633789062,
+    "price": 97.05000305175781,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "PEP": {
-    "prediction": 0.24071935045740003,
+    "prediction": 0.2390170381339768,
     "regime": "uptrend",
-    "price": 137.64999389648438,
+    "price": 137.10000610351562,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "PG": {
-    "prediction": 0.49763344590107816,
+    "prediction": 0.5165153514092403,
     "regime": "uptrend",
-    "price": 176.77000427246094,
+    "price": 177.0800018310547,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "NKE": {
-    "prediction": 0.4946577368365136,
+    "prediction": 0.5243202026751536,
     "regime": "downtrend",
-    "price": 34.189998626708984,
+    "price": 34.380001068115234,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "TGT": {
-    "prediction": 0.4588366852301515,
+    "prediction": 0.7334608660498719,
     "regime": "uptrend",
-    "price": 178.6999969482422,
+    "price": 173.67999267578125,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "XOM": {
-    "prediction": 0.7018072027965078,
+    "prediction": 0.7027828703075072,
     "regime": "downtrend",
-    "price": 162.14999389648438,
+    "price": 162.74000549316406,
     "sentiment": 0.0,
     "sector": "Energy",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "CVX": {
-    "prediction": 0.4156741661631651,
+    "prediction": 0.4162968263743232,
     "regime": "downtrend",
-    "price": 212.02000427246094,
+    "price": 212.4499969482422,
     "sentiment": 0.0,
     "sector": "Energy",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "OXY": {
-    "prediction": 0.6160681020568187,
+    "prediction": 0.6200047189297573,
     "regime": "downtrend",
-    "price": 54.279178619384766,
+    "price": 54.139896392822266,
     "sentiment": 0.0,
     "sector": "Energy",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "CAT": {
-    "prediction": 0.4774217867835694,
+    "prediction": 0.4888587148871881,
     "regime": "downtrend",
-    "price": 563.6900024414062,
+    "price": 563.4000244140625,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "HON": {
-    "prediction": 0.4291235577891096,
+    "prediction": 0.42798502377439285,
     "regime": "uptrend",
-    "price": 230.25,
+    "price": 231.6999969482422,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "BA": {
-    "prediction": 0.7526538824299892,
+    "prediction": 0.7653636885201336,
     "regime": "downtrend",
-    "price": 164.99000549316406,
+    "price": 163.9199981689453,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "GE": {
-    "prediction": 0.30770743557941815,
+    "prediction": 0.2700575827287214,
     "regime": "uptrend",
-    "price": 332.6099853515625,
+    "price": 334.7099914550781,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "LMT": {
-    "prediction": 0.3993035232304667,
+    "prediction": 0.44002991444680084,
     "regime": "uptrend",
-    "price": 618.239990234375,
+    "price": 623.010009765625,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "TSM": {
-    "prediction": 0.6634333962980392,
+    "prediction": 0.6349467805983957,
     "regime": "volatile",
-    "price": 339.741943359375,
+    "price": 336.591796875,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "INTC": {
-    "prediction": 0.3445620326812658,
+    "prediction": 0.38343601269652167,
     "regime": "downtrend",
-    "price": 55.63999938964844,
+    "price": 55.349998474121094,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "QCOM": {
-    "prediction": 0.5637456050645064,
+    "prediction": 0.5636819572207601,
     "regime": "downtrend",
-    "price": 155.92999267578125,
+    "price": 156.6999969482422,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "AVGO": {
-    "prediction": 0.6729214900195758,
+    "prediction": 0.7466979774376633,
     "regime": "volatile",
-    "price": 310.2200012207031,
+    "price": 312.0400085449219,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "MU": {
-    "prediction": 0.8193746294753032,
+    "prediction": 0.8172656912720754,
     "regime": "volatile",
-    "price": 678.1199951171875,
+    "price": 665.1500244140625,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "CRM": {
-    "prediction": 0.5726942521072622,
+    "prediction": 0.5577740767435752,
     "regime": "downtrend",
-    "price": 180.2100067138672,
+    "price": 183.3800048828125,
     "sentiment": 0.0,
     "sector": "Technology",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "SNOW": {
-    "prediction": 0.20768528464669994,
+    "prediction": 0.24419317870329732,
     "regime": "downtrend",
-    "price": 282.5299987792969,
+    "price": 298.2799987792969,
     "sentiment": 0.0,
     "sector": "Technology",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "NET": {
-    "prediction": 0.10197111328622624,
+    "prediction": 0.12873090299064188,
     "regime": "sideways",
-    "price": 362.29998779296875,
+    "price": 376.0,
     "sentiment": 0.0,
     "sector": "Technology",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "DDOG": {
-    "prediction": 0.484076674847721,
+    "prediction": 0.5100657048682398,
     "regime": "downtrend",
-    "price": 174.63999938964844,
+    "price": 188.8800048828125,
     "sentiment": 0.0,
     "sector": "Technology",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "CRWD": {
-    "prediction": 0.3528214357069489,
+    "prediction": 0.37052021422171405,
     "regime": "sideways",
-    "price": 245.47000122070312,
+    "price": 257.2300109863281,
     "sentiment": 0.0,
     "sector": "Technology",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "NOW": {
-    "prediction": 0.6093940426491874,
+    "prediction": 0.6090112538275556,
     "regime": "downtrend",
-    "price": 83.48999786376953,
+    "price": 86.16999816894531,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "ADBE": {
-    "prediction": 0.5464617296396755,
+    "prediction": 0.5554755038653434,
     "regime": "downtrend",
-    "price": 214.91000366210938,
+    "price": 220.5800018310547,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "ORCL": {
-    "prediction": 0.42343095233387085,
+    "prediction": 0.42575851471217113,
     "regime": "downtrend",
-    "price": 94.80000305175781,
+    "price": 97.18000030517578,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "INTU": {
-    "prediction": 0.3950685651535554,
+    "prediction": 0.46169456028796874,
     "regime": "downtrend",
-    "price": 273.7699890136719,
+    "price": 283.0,
     "sentiment": 0.0,
     "sector": "Unknown",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "SOFI": {
-    "prediction": 0.21698672993226645,
+    "prediction": 0.23660060739033154,
     "regime": "downtrend",
-    "price": 12.6899995803833,
+    "price": 13.079999923706055,
     "sentiment": 0.0,
     "sector": "Financials",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "PLTR": {
-    "prediction": 0.29756414513759877,
-    "regime": "downtrend",
-    "price": 177.55999755859375,
+    "prediction": 0.18141213015540605,
+    "regime": "sideways",
+    "price": 184.4199981689453,
     "sentiment": 0.0,
     "sector": "Technology",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "RIVN": {
-    "prediction": 0.7074246708880244,
+    "prediction": 0.7095887131008136,
     "regime": "downtrend",
     "price": 11.84000015258789,
     "sentiment": 0.0,
     "sector": "Consumer",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "HOOD": {
-    "prediction": 0.507030285394541,
+    "prediction": 0.5094886006760467,
     "regime": "downtrend",
-    "price": 69.08999633789062,
+    "price": 69.37999725341797,
     "sentiment": 0.0,
     "sector": "Financials",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   },
   "MARA": {
-    "prediction": 0.47562027920012856,
+    "prediction": 0.5116711205333194,
     "regime": "downtrend",
-    "price": 4.75,
+    "price": 4.739999771118164,
     "sentiment": 0.0,
     "sector": "Technology",
     "signal": "MARKET_HOLD",
     "combined": 0.0,
-    "saved_at": "2026-12-14T16:26:10.816038-05:00"
+    "saved_at": "2026-12-15T16:23:32.231655-05:00"
   }
 }
